@@ -30,7 +30,3 @@ python -m unittest test_puente -v
 ```
 
 Cuentas del prototipo (contraseña `demo123`): `laura.gomez`, `andres.ruiz`, `marta.rincon`, `admin`.
-
-## Advertencia de datos
-
-Todos los datos son ficticios. El sistema no registra diagnósticos, tratamientos ni historias clínicas, en concordancia con el alcance definido en la formulación del proyecto.
